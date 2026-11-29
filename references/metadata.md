@@ -2,7 +2,7 @@
 
 Write metadata after the story is locked and before upload. The job is to get the click without spoiling the punch.
 
-These films are 45-59 s vertical, so they go up as **Shorts** (and as Reels on Facebook), not as long regular videos.
+If the brief is 45-59 s, the film goes up as a **Short** (and can also go up as a Reel). If the brief is format **(E)**, 8-16 minutes, it is **not** a Short: upload it as a regular vertical video on YouTube, and as a Reel or a regular vertical video on Facebook.
 
 ## Title
 

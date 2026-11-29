@@ -83,17 +83,20 @@ Start with the Direction & Quality Loop. Write one direction brief for the
 whole series BEFORE the plots: feel and references, quality bar, and concrete
 craft numbers. If I name a style pack, copy its defaults and adjust. If I do
 not, choose one pack and say why. Format: 6 episodes, 45-59 s each, vertical
-9:16, 1080×1920, 30 fps, burned-in Thai captions — unless I ask for a longer
-well-told vertical story instead of Shorts, in which case lock that range.
+9:16, 1080×1920, 30 fps, burned-in Thai captions — unless I pick format (E),
+a long vertical episode of 8-16 minutes, in which case lock that range and
+do not treat the episodes as Shorts.
 
 This is a first-time series build. After a draft brief, run the layout picker:
 3-4 quick typography mocks of the same EP.1 hook (see references/layout-picker.md),
-showing captions, font, safe zones, title, episode tag and CTA. Options: (A)
-full-bleed captions, (B) 16:9 letterbox with title and subscribe/caption bars
-(the earlier ghost-2d look; the original ห้ามเก็บซองแดง used this), (C) comic
-stack, (D) POV minimal text. The current lean is (A) for engagement. STOP and
+showing captions, font, safe zones, title, series chip, speaker tags and CTA.
+Options: (A) full-bleed captions, (B) 16:9 letterbox with title and
+subscribe/caption bars (the earlier ghost-2d look; the original ห้ามเก็บซองแดง
+used this), (C) comic stack, (D) POV minimal text, and format (E) a long
+vertical episode of 8-16 minutes, usually with (A). The current lean is (A),
+or (A)+(E) if I want Facebook / Reels engagement and a longer tell. STOP and
 wait for my pick before writing pictures into production. Then write the
-layout into the brief and keep it for all six episodes.
+layout and length into the brief and keep them for all episodes.
 
 Then invent at least five SERIES loglines and pick the one with the biggest
 finale payoff, not the catchiest EP.1. Write a full arc bible in this shape:

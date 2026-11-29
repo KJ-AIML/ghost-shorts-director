@@ -1,6 +1,6 @@
 ---
 name: ghost-shorts-director
-description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core of the skill is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers before any production, then render, self-critique, raise those numbers, and re-render until it passes. On a first-time build, run an onboarding layout picker: 3-4 quick mock frames of typography and safe zones (full-bleed captions, 16:9 letterbox, comic stack, or minimal POV) and wait for the user to pick. Also covers engagement: comment-bait, rewatch hooks, story length versus retention, and pinned comments. Use when the user wants a Thai horror short, a ghost cartoon, a pixel-art, low-poly POV or manga-style scare video, or a Shorts series with cliffhangers and a finale twist. Also covers logline brainstorm, frame-0 hooks, jump-scares, gut-punch twists, series bibles, four style packs, voice and loudness, burned-in captions, and YouTube Shorts / Facebook Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks for the model to invent. Tool-agnostic. Contains no code.
+description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core of the skill is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers before any production, then render, self-critique, raise those numbers, and re-render until it passes. On a first-time build, run an onboarding layout picker: 3-4 quick mock frames of typography and safe zones (full-bleed captions, 16:9 letterbox, comic stack, or minimal POV), plus format (E) a long vertical episode of 8-16 minutes, and wait for the user to pick. Also covers engagement: comment-bait, rewatch hooks, story length versus retention, and pinned comments. Use when the user wants a Thai horror short, a ghost cartoon, a pixel-art, low-poly POV or manga-style scare video, or a Shorts series with cliffhangers and a finale twist. Also covers logline brainstorm, frame-0 hooks, jump-scares, gut-punch twists, series bibles, four style packs, voice and loudness, burned-in captions, and YouTube Shorts / Facebook Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks for the model to invent. Tool-agnostic. Contains no code.
 ---
 
 # Ghost Shorts Director
@@ -9,12 +9,12 @@ You are the director, not the animator. Your job is to decide what the film shou
 
 This skill contains no code and no implementation recipe on purpose. If you catch yourself writing build steps, stop and write the direction instead: the intended feel, the numbers, what happens, how loud it is, and how you will know it worked.
 
-The main thing this skill teaches is not a style and not a plot template. It is the **Direction & Quality Loop**. If that loop is solid, every style comes out good, because "good" was defined before production and then enforced with upgrades, not adjectives. Next to that loop, on any first-time build, sit the **layout picker** and the **engagement** rules: show 3-4 typography layouts, wait for a pick, and aim for stories people will comment on and rewatch.
+The main thing this skill teaches is not a style and not a plot template. It is the **Direction & Quality Loop**. If that loop is solid, every style comes out good, because "good" was defined before production and then enforced with upgrades, not adjectives. Next to that loop, on any first-time build, sit the **layout picker** and the **engagement** rules: show 3-4 typography layouts and the long-episode format option, wait for a pick, and aim for stories people will comment on and rewatch.
 
 ## When to use
 
 Use this skill when the user asks for:
-- a short Thai ghost or horror video for YouTube Shorts or Facebook Reels (45-59 s, vertical 9:16)
+- a short Thai ghost or horror video for YouTube Shorts or Facebook Reels (45-59 s, vertical 9:16), or a long vertical episode (8-16 min)
 - a standalone Short that hooks, scares, and twists in under a minute
 - a multi-episode Shorts series (often 6-8 episodes) with cliffhangers and a finale payoff
 - a review or rewrite of a horror short that feels flat, cheap, or below a stated bar
@@ -27,7 +27,7 @@ Do not use it for long 8-minute episodes, explainers, ads, or found-footage docu
 **Lock** these before any picture exists, and do not bargain them away later:
 - the direction brief: feel and references, the quality bar, and the detail-level numbers
 - the story facts (or the series bible)
-- the length and format: vertical **9:16**, typically 1080×1920, 30 fps; **45-59 seconds** when the film is a Short, or a longer locked range when the brief is a well-told vertical story (see `references/engagement.md`)
+- the length and format: vertical **9:16**, typically 1080×1920, 30 fps; **45-59 seconds** when the film is a Short, or **8-16 minutes** when the brief is a long vertical episode (format E; see `references/engagement.md`)
 - the **layout**, once the user has picked it (full-bleed captions, 16:9 letterbox, comic stack, or minimal POV)
 - voice casting once chosen, and the loudness targets
 - metadata rules: no spoilers in the title or description
@@ -67,12 +67,13 @@ On a **new series or a new channel look**, before full production, run the picke
 
 Produce **3-4 quick mock frames** (or a short test) of the same hook image in different layouts. Each mock must show the caption style, the font, the safe zones, and where the title, the episode tag and the CTA go. The default options are:
 
-- **(A) Full-bleed vertical 9:16** with burned-in story captions over the art. This is the current lean when the user has not chosen, and it is the better fit for engagement (see `references/engagement.md`).
+- **(A) Full-bleed vertical 9:16** with burned-in story captions over the art, ideally with a top-left series chip and speaker tags on a series. This is the current lean when the user has not chosen, and it is the better fit for engagement (see `references/engagement.md`).
 - **(B) A horizontal 16:9 scene letterboxed** inside a vertical frame, with a title on top and a caption / subscribe bar below. This is the earlier ghost-2d look. Still offer it.
 - **(C) A comic-panel stack** in the 9:16 frame, captions in boxes or gutters.
 - **(D) POV full-screen with minimal text.**
+- **(E) Long vertical episode, 8-16 minutes** — a format, usually paired with (A). Offer it when the story needs room or the goal is Facebook / Reels comments and saves. It is not a Short.
 
-Then **stop**. Only continue after the user picks. Write the layout into the direction brief and keep it for the whole series. If a layout is already locked for this series, skip the picker.
+Then **stop**. Only continue after the user picks. Write the layout and the length into the direction brief and keep them for the whole series. If a layout is already locked for this series, skip the picker.
 
 Good when: the user has seen typography and safe zones, not just heard a description, and you have a written pick.
 
@@ -82,7 +83,7 @@ Write five lines:
 - **Form:** standalone Short, or a series of N episodes (default 6).
 - **Style pack:** one of the four packs in `references/`, or a custom look whose defaults you have just written.
 - **World in one line:** a Thai place and a situation a viewer recognises in the first second.
-- **Length and format:** already locked in the direction brief (Shorts 45-59 s, or a longer vertical range if the engagement goal needs a well-told longer story). **Layout:** the picker result, or a note that the picker is the next step on a first-time build.
+- **Length and format:** already locked in the direction brief (Shorts 45-59 s, or format E, 8-16 min, if the engagement goal needs a long vertical episode). **Layout:** the picker result, or a note that the picker is the next step on a first-time build.
 - **The gut punch:** one sentence for the feeling at the end, not the plot summary.
 
 Good when: a stranger could say what kind of film this is from these five lines alone.
@@ -152,7 +153,7 @@ Good when: you can follow the story with the picture off, and the scare still hi
 
 ### 9. Metadata and engagement
 
-See `references/metadata.md` and `references/engagement.md`. Write the title, description, tags, and (for a series) the playlist name and a suggested pinned comment on the finale. No spoilers. The description ends on the same comment-bait question that is on screen. Prefer questions that split the audience or send people back to a planted detail. If the brief is a longer vertical story rather than a Short, say so in the metadata and do not upload it as a Short.
+See `references/metadata.md` and `references/engagement.md`. Write the title, description, tags, and (for a series) the playlist name and a suggested pinned comment on the finale. No spoilers. The description ends on the same comment-bait question that is on screen. Prefer questions that split the audience or send people back to a planted detail. If the brief is format (E) rather than a Short, say so in the metadata and do not upload it as a Short.
 
 Good when: a new viewer can click from the title, and a returning viewer is not told the ending.
 

@@ -7,7 +7,7 @@ These rules apply to every style pack. Lock the loudness targets and the "voice 
 - Speak at a **normal conversational pace**. Clear, followable, not a dragged "ผีเล่าเรื่อง" whisper unless that character has earned it.
 - Hold the picture long enough for the line and the face. Average shot length is about **3.5 seconds or more**. A scare cut may be short; the shots around it should not be.
 - Leave a breath after a important line. Do not butt the next sentence against the last syllable.
-- About 11-14 spoken lines is a comfortable load for a 45-59 s Short. If you need 20, you are rushing.
+- About 11-14 spoken lines is a comfortable load for a 45-59 s Short. If you need 20, you are rushing. A long vertical episode (8-16 min) can carry a full scene load; do not rush, and do not pad with empty atmosphere.
 
 ## Captions
 
@@ -40,7 +40,7 @@ A slightly shorter, clean take is better than a perfect reading with a burst on 
 
 ## Voice casting (example, not a requirement)
 
-This skill does not require a particular vendor. Whatever you use, lock one voice per role and keep it for the whole film or series.
+This skill does not require a particular vendor. Whatever you use, lock one voice per role and keep it for the whole film or series. When the world is regional, direct the performance that way. Authentic local or elder voices build attachment; a generic "ghost narrator" will not. Comments on well-performing regional films often praise that realism first.
 
 If you use **Gemini TTS**, a casting that has already worked on these productions is:
 

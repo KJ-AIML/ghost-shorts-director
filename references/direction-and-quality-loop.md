@@ -27,10 +27,10 @@ Feeling 10 seconds in:
 Feeling at the ending:
 
 ## Format (locked unless the user says otherwise)
-Length: 45-59 seconds for a Short, or this longer range if the brief is a well-told vertical story: ___
+Length: 45-59 seconds for a Short, or 8-16 minutes for format (E) a long vertical episode: ___
 Frame: vertical 9:16, 1080×1920
 Frame rate: 30 fps
-Layout pick (A full-bleed captions / B 16:9 letterbox / C comic stack / D POV minimal). Fill after the first-time picker: ___
+Layout pick (A full-bleed captions / B 16:9 letterbox / C comic stack / D POV minimal) and format (E long vertical episode, 8-16 min, usually with A). Fill after the first-time picker: ___
 Typography and safe zones (title, episode tag, captions, CTA): ___
 Engagement goal (comment question, rewatch hook, pinned-comment plan): ___
 Captions: burned in, Thai-capable, readable at phone size, placement follows the layout pick
