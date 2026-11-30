@@ -2,9 +2,9 @@
 
 This is the core of the skill. It is style-agnostic. Do it **before any production**, and again after every draft or render, until the film passes the bar you wrote down.
 
-Story engines, the layout picker, engagement rules and style packs come after. They plug numbers, typography and narrative rules into this loop. If the loop is solid, a change of style still comes out good, because "good" was defined as craft numbers and a bar, not as a mood adjective.
+On a first-time build, the setup wizard in `references/setup-onboarding.md` comes even before this brief. Story engines, the layout picker (now a step inside setup), engagement rules and style packs come after. They plug numbers, typography and narrative rules into this loop. If the loop is solid, a change of style still comes out good, because "good" was defined as craft numbers and a bar, not as a mood adjective.
 
-## Why this comes first
+## Why the brief still comes before production
 
 A model that starts by "making the video" usually produces a soft first draft and then rewords the prompt ("more cinematic, more detailed, scarier"). That does not raise the skill level. A model that first writes a direction brief is forced to say, in numbers, what the picture and the sound must be. When the draft is below the bar, the next move is to **raise those numbers** and re-render: more mesh, more in-betweens, another shading layer, a cleaner mix — not a new adjective.
 
@@ -12,12 +12,23 @@ A model that starts by "making the video" usually produces a soft first draft an
 
 Write this down and keep it next to the film. Fill every heading. If a style pack is already chosen, start from its **defaults for the direction brief** and adjust. If no pack is chosen yet, invent numbers that match the feel, then pick a pack (or a custom look) that can actually hit them.
 
-Do not start full production until this brief exists. On a first-time build, leave the layout line blank, produce the 3-4 typography mocks in `references/layout-picker.md`, wait for a pick, then fill the layout and safe-zone lines before you render the film.
+Do not start full production until this brief exists. On a first-time build, run `references/setup-onboarding.md` first, wait for every pick, and paste the Setup block at the top of this brief before you fill the rest. The typography and length answers come from `references/layout-picker.md`, which is a step inside that wizard. Never leave the render tool, the voice source, or the style for a lane to choose later.
 
 ### Template (fill in)
 
 ```text
 # Direction brief
+
+## Setup (locked)
+Team mode: solo / 5-agent team / custom (___ lanes):
+Style pack: low-poly 3D / pixel 8-bit / 2D Thai ghost / manga B/W / AI image plus motion / custom:
+Render tool: Remotion / HTML-canvas / Three.js / Veo or Google Flow / other (name it):
+Voice source: Gemini TTS (AI Studio) / Gemini CLI proxy / ElevenLabs / other TTS / user recording:
+Voice cast (role → voice):
+Image source: Gemini or Nano Banana / other (name it) / none (drawn in the render tool):
+Layout and length: (A / B / C / D typography) + Short 45-59 s or format (E) 8-16 min:
+Budget: lean / max quality:
+Posting targets (do not post until the user says yes):
 
 ## Feel and references
 Look we want it to feel like:

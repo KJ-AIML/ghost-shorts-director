@@ -1,6 +1,8 @@
 # Onboarding: style and layout picker
 
-On a **first-time build** (a new series, a new channel look, or the first film in a new format), do this **before full production**. It is part of the default core, next to the Direction & Quality Loop.
+This picker is one step of the first-time **setup wizard** in `references/setup-onboarding.md`. Run the whole wizard, not only this file, before the direction brief. The wizard also locks team mode, style, render tool, voice and image source, budget, and posting targets.
+
+On a **first-time build** (a new series, a new channel look, or the first film in a new format), do this typography step **before full production**, as part of setup, and before the Direction & Quality Loop's brief is filled.
 
 Produce **3-4 quick mock frames** (or a 2-3 second test) of the **same hook image** in different layouts, and, when this is a new series or the goal is engagement, also present **format (E)**: a long vertical episode of **8-16 minutes**. Show the caption style, the font, the safe zones, and where the title, the episode tag, the series chip and the CTA go. Label them clearly, then **stop and let the user pick**. Do not write the full bible into finished pictures, and do not render the episode, until a layout and a length are locked.
 

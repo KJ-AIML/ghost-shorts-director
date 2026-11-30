@@ -2,6 +2,8 @@
 
 These rules apply to every style pack. Lock the loudness targets and the "voice is louder than SFX" rule. Leave the exact score, the scare timbre, and the line readings free, as long as they clear the bar.
 
+The voice **source** (Gemini TTS through a Google AI Studio API key, a CLI proxy for Gemini, ElevenLabs, another TTS, or a user recording) is a first-time **setup** pick. See `references/setup-onboarding.md`. Do not silently change it. Do not write API keys or other secrets into the brief or the job folder.
+
 ## Pace and picture
 
 - Speak at a **normal conversational pace**. Clear, followable, not a dragged "ผีเล่าเรื่อง" whisper unless that character has earned it.

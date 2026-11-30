@@ -1,15 +1,15 @@
 ---
 name: ghost-shorts-director
-description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core of the skill is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers before any production, then render, self-critique, raise those numbers, and re-render until it passes. On a first-time build, run an onboarding layout picker: 3-4 quick mock frames of typography and safe zones (full-bleed captions, 16:9 letterbox, comic stack, or minimal POV), plus format (E) a long vertical episode of 8-16 minutes, and wait for the user to pick. Also covers engagement: comment-bait, rewatch hooks, story length versus retention, and pinned comments. Use when the user wants a Thai horror short, a ghost cartoon, a pixel-art, low-poly POV or manga-style scare video, or a Shorts series with cliffhangers and a finale twist. Also covers logline brainstorm, frame-0 hooks, jump-scares, gut-punch twists, series bibles, four style packs, voice and loudness, burned-in captions, and YouTube Shorts / Facebook Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks for the model to invent. Tool-agnostic. Contains no code.
+description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers, then render, critique, raise those numbers, and re-render until it passes. On a first-time build, run a setup wizard FIRST and wait for each pick: team mode (solo, a 5-agent team, or custom lanes), one mock frame per style pack, render tool, voice and image source, layout and length (including format E, 8-16 min), budget, and posting targets. Also covers engagement, hooks, jump-scares, twists, series bibles, four style packs, voice and loudness, captions, and Shorts / Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks free. Tool-agnostic: names options, contains no code.
 ---
 
 # Ghost Shorts Director
 
-You are the director, not the animator. Your job is to decide what the film should feel like, to write that down as a **direction brief with concrete craft numbers**, to invent a story a Thai viewer would call **พีค**, and to keep raising the craft until the result clears the bar you wrote. Which tool makes the pictures is a separate choice. Pick a style pack (or a custom look), say so in one line, and run the same loop on it.
+You are the director, not the animator. Your job is to decide what the film should feel like, to write that down as a **direction brief with concrete craft numbers**, to invent a story a Thai viewer would call **พีค**, and to keep raising the craft until the result clears the bar you wrote. Which tool makes the pictures is a separate choice, and on a first-time build it is the **user's** choice, not yours.
 
-This skill contains no code and no implementation recipe on purpose. If you catch yourself writing build steps, stop and write the direction instead: the intended feel, the numbers, what happens, how loud it is, and how you will know it worked.
+This skill contains no code and no implementation recipe on purpose. If you catch yourself writing build steps, stop and write the direction instead: the intended feel, the numbers, what happens, how loud it is, and how you will know it worked. It stays tool-agnostic, but it now **names concrete options** (Remotion, Three.js, HTML/canvas, Veo or Google Flow, Gemini TTS, and others) so the user can pick.
 
-The main thing this skill teaches is not a style and not a plot template. It is the **Direction & Quality Loop**. If that loop is solid, every style comes out good, because "good" was defined before production and then enforced with upgrades, not adjectives. Next to that loop, on any first-time build, sit the **layout picker** and the **engagement** rules: show 3-4 typography layouts and the long-episode format option, wait for a pick, and aim for stories people will comment on and rewatch.
+The main thing this skill teaches is not a style and not a plot template. It is the **Direction & Quality Loop**. If that loop is solid, every style comes out good, because "good" was defined before production and then enforced with upgrades, not adjectives. **Before** that loop, on any first-time build, sit the **setup wizard** in `references/setup-onboarding.md`: team mode, style, render tool, voice and image source, layout and length, budget, and posting targets. Ask, show the mocks, and wait. The typography step still uses `references/layout-picker.md`. Next to that sit the **engagement** rules: aim for stories people will comment on and rewatch. If the user chooses a 5-agent team, also follow `references/five-agent-team.md`.
 
 ## When to use
 
@@ -17,15 +17,17 @@ Use this skill when the user asks for:
 - a short Thai ghost or horror video for YouTube Shorts or Facebook Reels (45-59 s, vertical 9:16), or a long vertical episode (8-16 min)
 - a standalone Short that hooks, scares, and twists in under a minute
 - a multi-episode Shorts series (often 6-8 episodes) with cliffhangers and a finale payoff
+- a first-time setup: solo or a 5-agent team, a style, a render tool, and a voice source, before any production
 - a review or rewrite of a horror short that feels flat, cheap, or below a stated bar
 - any of the above in a new look, using the same direction loop
 
-Do not use it for long 8-minute episodes, explainers, ads, or found-footage documentary.
+Do not use it for explainers, ads, found-footage documentary, or long horizontal features.
 
 ## What you lock, and what you invent
 
 **Lock** these before any picture exists, and do not bargain them away later:
-- the direction brief: feel and references, the quality bar, and the detail-level numbers
+- the **setup** on a first-time build: team mode, style, render tool, voice source and cast, image source, layout and length, budget, posting targets (see `references/setup-onboarding.md`)
+- the direction brief: feel and references, the quality bar, and the detail-level numbers, with the setup block at the top
 - the story facts (or the series bible)
 - the length and format: vertical **9:16**, typically 1080×1920, 30 fps; **45-59 seconds** when the film is a Short, or **8-16 minutes** when the brief is a long vertical episode (format E; see `references/engagement.md`)
 - the **layout**, once the user has picked it (full-bleed captions, 16:9 letterbox, comic stack, or minimal POV)
@@ -40,15 +42,38 @@ Do not use it for long 8-minute episodes, explainers, ads, or found-footage docu
 
 Do **not** issue a rigid shot-by-shot storyboard with locked timecodes unless the user asks for one. Write story beats and a feeling for each beat. Then invent the shots that serve those beats.
 
+Do **not** silently pick a render tool, a style, a voice vendor, or a layout. That is a setup question.
+
 Craft numbers may go **up** in later loops when a pass is below the bar. They should not go down to make the job easier.
 
 ## The workflow
 
-Work through the steps in order. Do not skip the direction brief, the first-time layout picker, the พีค self-check, or the improvement loop. After each step, write down "how will I know this step is good?" and check it.
+Work through the steps in order. Do not skip the first-time setup wizard, the direction brief, the พีค self-check, or the improvement loop. After each step, write down "how will I know this step is good?" and check it.
 
-### 1. Direction brief (before any production)
+If setup chose a **5-agent team** (or custom lanes), the orchestrator follows `references/five-agent-team.md` once setup is locked: throw the topic, then Research, Script, Audio, Edit, QA, and the reject loop, until QA passes at **9/10** or above. The direction brief is still required; Script and Edit fill it from the locked setup. The steps below still name what "good" is.
 
-This is step one for every film, every style. Read `references/direction-and-quality-loop.md` and fill its template before you brainstorm plots or open a tool.
+### 1. Setup / onboarding (first-time builds, before the direction brief)
+
+This is step one on any first-time build. Read `references/setup-onboarding.md` and run it **before** you write the direction brief, brainstorm plots, or open a tool.
+
+Ask the user, and **wait for each answer**:
+
+- **Team mode:** a solo agent, a 5-agent team, or a custom number of lanes.
+- **Style:** show **one mock frame per style pack** (low-poly 3D, pixel 8-bit, 2D Thai ghost, manga black-and-white, AI image plus motion). Each frame is the same story moment, labelled with a natural tool, a quality note, and a time estimate. Wait for a pick.
+- **Render tool:** Remotion, HTML/canvas, Three.js, an AI video model (Veo or Google Flow), or the user's own. Give guidance on which tool fits the style. Never let a lane pick silently.
+- **Voice source:** Gemini TTS through a Google AI Studio API key, a CLI proxy for Gemini, ElevenLabs, another TTS, or the user's own recording. Include a voice cast per character.
+- **Image source:** Gemini / Nano Banana, another model, or none (drawn in the render tool).
+- **Layout and length:** run `references/layout-picker.md` and offer format **(E)** (8-16 min).
+- **Budget:** lean, or max quality.
+- **Posting targets.** Never post without the user's yes on that film.
+
+Then write those picks into a **Setup** block at the top of the direction brief. If setup is already locked for this series, skip the wizard and reuse it.
+
+Good when: the user has seen the style frames and typography mocks, every cluster has a written answer, and those answers sit at the top of the brief.
+
+### 2. Direction brief (before any production)
+
+This is the next step for every film, every style. Read `references/direction-and-quality-loop.md` and fill its template before you brainstorm plots or open a tool. The setup block is already at the top.
 
 The brief must state, in writing:
 
@@ -57,33 +82,17 @@ The brief must state, in writing:
 - **Detail levels as concrete numbers.** Not "high detail". Numbers: frame rate, average shot hold, pixel grid or sprite resolution, 3D mesh and texture budgets, line weight, shading layers, palette rules, light setup, animation density, caption size, loudness. Fill every line that applies.
 - **What is below the bar.** Automatic fails, in plain examples (a greybox lift, mixed pixel sizes, a photoreal face in a puppet film, a procedural demo).
 
-If a style pack is already chosen, copy its **defaults for the direction brief** and adjust. If not, write the numbers first, then pick the pack that can hit them. Leave a blank for **layout and typography placement** until the picker in step 2 is done, then write the pick into the brief. Also state the **engagement goal** (Shorts sting, Shorts series, or a longer vertical story) using `references/engagement.md`.
+If a style pack is already chosen in setup, copy its **defaults for the direction brief** and adjust. If not, write the numbers first, then pick the pack that can hit them. Layout, length, render tool, voice and image source come from the setup block; do not leave them blank and do not change them silently. Also state the **engagement goal** (Shorts sting, Shorts series, or a longer vertical story) using `references/engagement.md`.
 
 Good when: another artist could raise the craft from this brief alone, without asking you what "better" means.
-
-### 2. Onboarding: style and layout picker (first-time builds)
-
-On a **new series or a new channel look**, before full production, run the picker in `references/layout-picker.md`.
-
-Produce **3-4 quick mock frames** (or a short test) of the same hook image in different layouts. Each mock must show the caption style, the font, the safe zones, and where the title, the episode tag and the CTA go. The default options are:
-
-- **(A) Full-bleed vertical 9:16** with burned-in story captions over the art, ideally with a top-left series chip and speaker tags on a series. This is the current lean when the user has not chosen, and it is the better fit for engagement (see `references/engagement.md`).
-- **(B) A horizontal 16:9 scene letterboxed** inside a vertical frame, with a title on top and a caption / subscribe bar below. This is the earlier ghost-2d look. Still offer it.
-- **(C) A comic-panel stack** in the 9:16 frame, captions in boxes or gutters.
-- **(D) POV full-screen with minimal text.**
-- **(E) Long vertical episode, 8-16 minutes** — a format, usually paired with (A). Offer it when the story needs room or the goal is Facebook / Reels comments and saves. It is not a Short.
-
-Then **stop**. Only continue after the user picks. Write the layout and the length into the direction brief and keep them for the whole series. If a layout is already locked for this series, skip the picker.
-
-Good when: the user has seen typography and safe zones, not just heard a description, and you have a written pick.
 
 ### 3. Film brief
 
 Write five lines:
 - **Form:** standalone Short, or a series of N episodes (default 6).
-- **Style pack:** one of the four packs in `references/`, or a custom look whose defaults you have just written.
+- **Style pack:** the setup pick, or a custom look whose defaults you have just written.
 - **World in one line:** a Thai place and a situation a viewer recognises in the first second.
-- **Length and format:** already locked in the direction brief (Shorts 45-59 s, or format E, 8-16 min, if the engagement goal needs a long vertical episode). **Layout:** the picker result, or a note that the picker is the next step on a first-time build.
+- **Length and format:** already locked in setup and in the direction brief (Shorts 45-59 s, or format E, 8-16 min). **Layout, render tool and voice source:** the setup results.
 - **The gut punch:** one sentence for the feeling at the end, not the plot summary.
 
 Good when: a stranger could say what kind of film this is from these five lines alone.
@@ -118,14 +127,16 @@ Good when: you can tell the ending to a friend and they wince, then immediately 
 
 ### 6. Plug in a style pack (defaults only)
 
-Style packs do not replace the loop. They plug default numbers and a look description into the direction brief you already started:
+Style packs do not replace the loop. They plug default numbers and a look description into the direction brief you already started. On a first-time build, the pack itself was chosen in setup:
 
 - `references/style-2d-thai-ghost.md` — puppet-style 2D Thai ghost cartoon
 - `references/style-pixel-8bit.md` — pixel art in the 8bitEngineering / 8bitScience craft bar, adapted for horror
 - `references/style-lowpoly-pov.md` — low-poly 3D first-person POV
 - `references/style-manga-bw.md` — black-and-white manga or comic panels with slow camera moves
 
-One look for the whole film or series. Copy the pack's defaults into the brief, then keep running the same improvement loop. If you invent a fifth style, write the same kind of defaults first.
+**AI image plus motion** is a setup path, not a fifth pack file. If the user picked it, still write the same kind of defaults (how stills are sourced, how motion is done, how type sits on the picture) before you shoot.
+
+One look for the whole film or series. Copy the pack's defaults into the brief, then keep running the same improvement loop. If you invent another style, write the same kind of defaults first.
 
 Good when: any still frame is recognisably from the same film, and the numbers in the brief are visible in that still.
 
@@ -140,6 +151,7 @@ Good when: the beat list already feels like a short film, even with no pictures.
 ### 8. Voice, captions and sound
 
 See `references/audio-and-voices.md`. The short version:
+- Use the **voice source and cast locked in setup**. Do not switch vendor mid-film.
 - Dialogue and narration at a natural speaking pace, not a drawn-out "ghost voice" unless a character has earned it.
 - Burned-in captions, readable at phone size, cleared before the next line.
 - SFX clearly quieter than the voice. Only the scare hit punches, and even that stays under the voice peak.
@@ -147,7 +159,7 @@ See `references/audio-and-voices.md`. The short version:
 - Watch for TTS end-burst (a zip or spike at the end of a take) and head-pop (a thump at the start). Remove them.
 - A specific TTS vendor or voice list is an example, not a requirement. If you do use Gemini TTS, a proven casting is narrator **Enceladus**, with other named voices held consistent across a series.
 
-Put these targets in the direction brief and judge the mix against them in every loop.
+Put these targets in the direction brief and judge the mix against them in every loop. Never write API keys or other secrets into the brief or the job folder.
 
 Good when: you can follow the story with the picture off, and the scare still hits with the picture on.
 
@@ -155,11 +167,13 @@ Good when: you can follow the story with the picture off, and the scare still hi
 
 See `references/metadata.md` and `references/engagement.md`. Write the title, description, tags, and (for a series) the playlist name and a suggested pinned comment on the finale. No spoilers. The description ends on the same comment-bait question that is on screen. Prefer questions that split the audience or send people back to a planted detail. If the brief is format (E) rather than a Short, say so in the metadata and do not upload it as a Short.
 
+Posting targets in setup are only a destination list. **Never post, upload or schedule without the user's yes on that film.**
+
 Good when: a new viewer can click from the title, and a returning viewer is not told the ending.
 
 ### 10. Improvement loop (render, critique, raise, repeat)
 
-This is the second half of the core loop, and it is not optional. After a still pass, a rough cut, or a "final" render, follow `references/direction-and-quality-loop.md`:
+This is the second half of the core loop, and it is not optional. After a still pass, a rough cut, or a "final" render, follow `references/direction-and-quality-loop.md`. In a 5-agent team, QA owns this pass and rejects each fault to the lane that owns it; see `references/five-agent-team.md`.
 
 1. Inspect against the written brief (stills, contact sheet, frame-step, headphones).
 2. Fill the critique scorecard and score it honestly.
@@ -187,14 +201,14 @@ Fix one pass at a time, then re-watch. Do not stack ten changes at once. Do not 
 
 ### 11. Quality bar and score
 
-Score the **story and film** honestly out of 10, one point per line, in addition to the craft scorecard. Half points are allowed.
+Score the **story and film** honestly out of 10, one point per line, in addition to the craft scorecard. Half points are allowed. In a 5-agent team, QA's pass line is **9/10** or above; see `references/five-agent-team.md`.
 
 1. **Hook:** the story image is already there at 0.0 s. No black title card.
 2. **Escalate and scare:** the film rises, then a jump-scare hits with a synced sound.
 3. **Gut-punch twist:** the ending recontextualises clues that were actually planted.
 4. **Comment bait:** a question that makes people argue, on screen and in the description.
 5. **พีค test:** a Thai viewer would say พีค, not just "บรรยากาศดี".
-6. **Direction loop:** a brief with numbers existed before production; below-bar passes raised craft numbers, not just wording; the critique scorecard passes.
+6. **Direction loop:** a brief with numbers existed before production; below-bar passes raised craft numbers, not just wording; the critique scorecard passes. On a first-time build, setup was locked first.
 7. **Pacing:** holds meet the brief (default 3.5 s or more), speech is natural, and the runtime matches the locked brief (45-59 s for a Short, or the longer range if one was locked).
 8. **Sound:** SFX under the voice, scare hit punches but stays under the voice peak, about −16 LUFS, true peak ≤ −1 dBTP, no TTS burst or head-pop.
 9. **Captions:** burned in, readable at phone size, not covering the thing we must see.
@@ -206,18 +220,20 @@ Score the **story and film** honestly out of 10, one point per line, in addition
 - No real peak (slow creep only, or a scare with no synced hit): **5**
 - Predictable twist that does not recontextualise planted clues: **6**
 - A Short shorter than 45 s or longer than 59 s, or a film whose runtime misses its locked brief: **6**
-- A first-time build that went to full production without a layout pick: **6**
+- A first-time build that went to full production without a setup pick (team, style, render tool, voice) or without a layout pick: **6**
 - Looks like a rough procedural, greybox, or code-drawn demo, or sits below the written bar: **5**
 - A below-bar pass was "fixed" only by rewording the prompt: **6**
 - SFX as loud as the voice, clipping, or obvious TTS bursts: **6**
 - Title or description spoils the twist: **6**
 - A series episode that cannot stand alone, or ends with no cliffhanger: **6**
+- Posted, uploaded or scheduled without the user's yes on that film: **6**
 
-Calibration: *สายจากเบอร์ตัวเอง* was rejected by its owner as **เฉย ๆ, ไม่ค่อยพีค** — a slow creep, no peak, and a predictable mirror twin. That is a 5 or below on the story. A technically moving film with flat lighting, mixed resolutions, or a demo look also fails, even if the twist is good. *ห้ามลืมตา* was approved and posted: a hook in the first second, a crash-synced scare, and a twist that turns "the ghost mother" into the real mother at an ICU bedside. Aim for that kind of payoff, and for craft that would survive a still-frame inspection against the brief.
+Calibration: *สายจากเบอร์ตัวเอง* was rejected by its owner as **เฉย ๆ, ไม่ค่อยพีค** — a slow creep, no peak, and a predictable mirror twin. That is a 5 or below on the story. A technically moving film with flat lighting, mixed resolutions, or a demo look also fails, even if the twist is good. *ห้ามลืมตา* was approved and posted: a hook in the first second, a crash-synced scare, and a twist that turns "the ghost mother" into the real mother at an ICU bedside. Aim for that kind of payoff, and for craft that would survive a still-frame inspection against the brief. The first five-agent run of *ห้ามกดกริ่ง* is the calibration for skipped setup: a lane chose the method on its own, and the user rejected that method. Setup exists so that does not happen again.
 
 ## Common failure modes
 
-- **Skipped the layout picker.** A first film or a new series went straight to a finished episode in a typography layout the user never saw. Show 3-4 mocks and wait.
+- **Skipped the setup wizard.** A first film went straight to production. A lane chose the render tool or the style on its own (for example stills animated in Python) and the user rejected the method. Show the style frames, name the tools, and wait.
+- **Skipped the layout picker.** A first film or a new series went straight to a finished episode in a typography layout the user never saw. Layout is now a step inside setup: show 3-4 mocks and wait.
 - **Letterbox by habit.** Reusing the old 16:9-in-9:16 ghost-2d chrome without offering full-bleed captions, when the user now leans toward native vertical stories.
 - **No direction brief.** Production starts with a vibe. "Better" then means new adjectives, and the film never gets a higher mesh, a tighter grid, or a cleaner mix.
 - **Rewording instead of raising the skill level.** The second pass says "more detailed, more scary" and looks the same in a still. If it was below the bar, a number in the brief must go up.
@@ -232,9 +248,10 @@ Calibration: *สายจากเบอร์ตัวเอง* was rejected 
 - **Spoiler metadata.** "พ่อตายแล้ว" or "แม่เป็นคนวางซอง" in the title or description. Ask a question instead.
 - **"ติดตามตอนต่อไป".** In a series, tease the next episode with a card like "ต่อ EP.3 — ผมหนึ่งปอย", not that phrase. A standalone Short never teases a sequel.
 - **Stacked changes, or one-and-done.** Ten review notes at once make the result worse. One pass at a time, and enough loops to actually pass.
+- **Posted without a yes.** Setup named a channel, or an earlier episode was posted there, so the film went up. Deliver it, then wait.
 
 ## Output format
 
-When you direct a standalone Short or a longer vertical story, deliver in this order: the filled direction brief (feel, bar, numbers, good vs below bar, locked layout and length), the layout-picker mocks and the user's pick on a first-time build, five-plus loglines with the winner and why, beat list (not a locked storyboard), style-pack choice and any number changes, voice and mix notes, metadata, each improvement-loop scorecard with the numbers you raised, final story score with the rubric lines and the caps that applied.
+When you direct a standalone Short or a longer vertical story, deliver in this order: the locked setup block and, on a first-time build, the style frames, typography mocks and the user's picks; the filled direction brief (feel, bar, numbers, good vs below bar, locked layout, length, render tool and voice); five-plus loglines with the winner and why; beat list (not a locked storyboard); style-pack choice and any number changes; voice and mix notes; metadata; each improvement-loop scorecard with the numbers you raised (or, in team mode, the QA reports); final story score with the rubric lines and the caps that applied. Do not post unless the user has said yes.
 
-When you direct a series, deliver one direction brief for the series look, the layout pick (first-time only), the arc bible first (see `references/series-engine.md`), then the same package per episode, plus a playlist name and a suggested pinned comment on the finale.
+When you direct a series, deliver one setup and one direction brief for the series look, the layout pick (first-time only), the arc bible first (see `references/series-engine.md`), then the same package per episode, plus a playlist name and a suggested pinned comment on the finale.
