@@ -1,6 +1,6 @@
 ---
 name: ghost-shorts-director
-description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers, then render, critique, raise those numbers, and re-render until it passes. On a first-time build, run a setup wizard FIRST and wait for each pick: team mode (solo, a 5-agent team, or custom lanes), one mock frame per style pack, render tool, voice and image source, layout and length (including format E, 8-16 min), budget, and posting targets. Also covers engagement, hooks, jump-scares, twists, series bibles, four style packs, voice and loudness, captions, and Shorts / Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks free. Tool-agnostic: names options, contains no code.
+description: Direct short-form Thai ghost/horror videos (standalone Shorts, multi-episode Shorts series, or longer well-told vertical stories, 9:16). The core is a style-agnostic Direction & Quality Loop: write a direction brief with feel, references, a quality bar and concrete craft numbers, then render, critique, raise those numbers, and re-render until it passes. On a first-time build, run a setup wizard FIRST and wait for each pick: team mode (solo, a 5-agent team, or custom lanes), one mock frame per style pack, render tool, voice and image source, layout and length (including format E, 8-16 min), budget, and posting targets. Also covers engagement, hooks, jump-scares, twists, series bibles, five style packs, voice and loudness, captions, and Shorts / Reels metadata. Lock the facts, the quality bar, the length and the format; leave shot order, camera, card copy and exact hooks free. Tool-agnostic: names options, contains no code.
 ---
 
 # Ghost Shorts Director
@@ -133,6 +133,7 @@ Style packs do not replace the loop. They plug default numbers and a look descri
 - `references/style-pixel-8bit.md` — pixel art in the 8bitEngineering / 8bitScience craft bar, adapted for horror
 - `references/style-lowpoly-pov.md` — low-poly 3D first-person POV
 - `references/style-manga-bw.md` — black-and-white manga or comic panels with slow camera moves
+- `references/style-stick3d.md` — 2.5D bean stickman characters in an outlined 3D world, word-cued camera (KJ's stick3d)
 
 **AI image plus motion** is a setup path, not a fifth pack file. If the user picked it, still write the same kind of defaults (how stills are sourced, how motion is done, how type sits on the picture) before you shoot.
 

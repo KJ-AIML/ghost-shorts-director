@@ -37,6 +37,7 @@ references/
   style-pixel-8bit.md                 Style pack: 8bitEngineering / 8bitScience pixel art, for horror
   style-lowpoly-pov.md                Style pack: low-poly 3D first-person POV
   style-manga-bw.md                   Style pack: black-and-white manga or comic panels
+  style-stick3d.md                    Style pack: 2.5D bean stickman in a 3D world (stick3d)
 examples/
   dont-open-your-eyes-prompt.md       Worked prompt: ห้ามลืมตา (standalone)
   red-envelope-series-bible.md        Worked series bible (summary) and a bible-writing prompt

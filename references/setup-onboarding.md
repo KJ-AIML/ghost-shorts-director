@@ -51,9 +51,10 @@ Label each frame with the pack name, a natural render tool, a short quality note
 | **Pixel art (8-bit craft)** | Remotion, with generated or drawn sprites locked to one grid | Closest to the 8bitEngineering / 8bitScience craft bar when the grid, outline and palette stay locked. | 5–8 hours |
 | **2D Thai ghost cartoon** | Remotion or HTML/canvas, puppets or drawn art | Clean when line weight and tone count stay consistent. Looks flat if the characters do not act. | 1.5–2 days |
 | **Manga / comic, black and white** | Remotion, as inked panels with slow camera moves | Reads like a printed ghost comic when the ink and screentone are sharp. | 4–6 hours |
+| **stick3d (2.5D bean stickman)** | KJ's stick3d repo: Blender EEVEE world + code-drawn cast + word-cued camera | Very lively: the camera never rests and faces never drift. Looks cute, so horror needs dark light presets and staged holds. | Not measured yet; a 360x640 draft renders in minutes |
 | **AI image plus motion** | Remotion for stills and typography, or an AI video model (Veo or Google Flow) for some shots | Often the most filmic stills. Motion can look soft, or like a slideshow, if the tool only pushes in on a still. | 3–5 hours |
 
-The first four packs have defaults in `references/style-*.md`. **AI image plus motion** is a production path, not a fifth pack file: still write the same kind of craft numbers (how stills are sourced, how motion is done, how type sits on the picture) before you shoot.
+The first five packs (including stick3d) have defaults in `references/style-*.md`. **AI image plus motion** is a production path, not a pack file: still write the same kind of craft numbers (how stills are sourced, how motion is done, how type sits on the picture) before you shoot.
 
 A custom look is allowed if the user names it. Write its numbers the same way.
 
